@@ -47,7 +47,11 @@ async function removeToken() {
   await load();
 }
 
-$('save').addEventListener('click', async () => { if (await save()) show('Saved.', 'ok'); });
+$('save').addEventListener('click', async () => {
+  if (!(await save())) return;
+  const { token } = await RecipeGitHub.getConfig();
+  show(token ? 'Saved. GitHub publishing is on.' : 'Saved. No token yet, so recipes still go to the local server.', token ? 'ok' : '');
+});
 $('test').addEventListener('click', test);
 $('remove').addEventListener('click', removeToken);
 load();
