@@ -17,7 +17,7 @@ and layout to look for instead.
 3. **Click "Load unpacked."** This opens your normal OS file picker.
 4. **Select this repo's `extension/` folder** (this one — the folder this
    README is in, not a file inside it) and confirm. A new card appears in
-   the extensions list titled **"Recipe Book Capture"**, version 1.0.0, with
+   the extensions list titled **"Recipe Book Capture"**, version 1.1.0, with
    a small terracotta plate icon.
 5. **Pin it to the toolbar.** Click the puzzle-piece "Extensions" icon in
    Chrome's toolbar (top-right, next to the address bar). Find "Recipe Book
@@ -26,13 +26,23 @@ and layout to look for instead.
 
 You're set — browse to any recipe page and click that icon.
 
+**Optional:** to have captured recipes publish to your live site on their
+own (even with the server off), right-click the icon → **Options** and add a
+GitHub token. See [Publishing straight from the extension](../README.md#publishing-straight-from-the-extension-optional).
+
 ## Troubleshooting
 
 - **Nothing happens when you click the icon.** Make sure the local server
   is running (`npm start` in the repo root). See the main
   [README](../README.md#using-it) for the full capture flow and debugging
   notes.
-- **Changed `manifest.json`, `background.js`, or `content.js`?** Click the
+- **Updated the extension (new version, new permissions)?** After pulling
+  new code, click reload on its card in `chrome://extensions`.
+- **"Saved locally, not published" notification.** GitHub rejected the save
+  (expired or mistyped token, wrong repository, missing Contents permission);
+  the message says which. The recipe is in your local book and goes live with
+  the next Refresh Live Site. Fix the token in the extension's options.
+- **Changed `manifest.json`, `background.js`, `github.js`, or `content.js`?** Click the
   circular reload icon on the extension's card in `chrome://extensions` —
   Chrome doesn't pick up file changes automatically.
 - **Want to see what the extension is doing?** Click "service worker" under

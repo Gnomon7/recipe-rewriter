@@ -7,7 +7,9 @@
   "scripts": {
     "start": "node server/index.js",
     "dev": "node --watch server/index.js",
-    "publish": "node scripts/publish.js"
+    "publish": "node scripts/publish.js",
+    "build:extension": "node scripts/build-extension.js",
+    "test": "node --test --test-timeout=30000 \"test/*.test.js\""
   },
   "license": "MIT",
   "dependencies": {

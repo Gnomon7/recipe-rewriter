@@ -73,6 +73,20 @@ Leave this running in a terminal (or use `npm run dev` while developing,
 which restarts automatically on file changes). Visit `http://localhost:5757`
 to see your (empty) recipe book.
 
+### Start it automatically at login (macOS)
+
+```bash
+scripts/install-login-item.sh
+```
+
+This installs a login item that starts the server whenever you log in and
+restarts it if it stops, so you never need a terminal for it. Run it only
+when nothing else is using the port (stop any `npm start` first). After
+pulling new code, restart with
+`launchctl kickstart -k gui/$(id -u)/com.recipebook.server`. Logs are in
+`~/Library/Logs/recipe-book.log`. `scripts/install-login-item.sh uninstall`
+removes it.
+
 ### Load the Chrome extension
 
 See [extension/README.md](extension/README.md) for step-by-step instructions
@@ -85,12 +99,57 @@ You'll get a notification confirming it was saved (or explaining why not,
 e.g. if the site doesn't publish structured recipe data). Open
 `http://localhost:5757` to see it in your book.
 
+## Publishing straight from the extension (optional)
+
+By default the live site only changes when you click **Refresh Live Site**.
+If you'd rather have a captured recipe go live on its own, give the extension
+a GitHub token and it saves each recipe straight to your published data file
+— even when the local server isn't running.
+
+1. In the extension's options (right-click its icon → **Options**), follow the
+   steps there to create a *fine-grained* token limited to this one
+   repository with **Contents: Read and write**, and paste it in.
+2. Click **Test connection**.
+
+From then on a capture is built in the browser (with the same code the server
+uses), committed to `docs/data/recipes.json`, and live after GitHub Pages
+rebuilds, usually within a minute. If GitHub can't be reached it saves to the
+local server instead and tells you, so nothing is lost.
+
+Things worth knowing:
+
+- Every capture goes public as soon as it's saved. There's no review step, so
+  fix a recipe afterwards in the editor and click Refresh Live Site.
+- Recipes saved this way reach your local book by themselves: the server
+  pulls them in at startup, every few minutes (`REMOTE_SYNC_MINUTES`, `0`
+  turns it off), and whenever you click Refresh Live Site. Refresh Live Site
+  also catches up with GitHub first, so it never erases them.
+- Rewriting here always uses the free local engine; `REWRITE_ENGINE=claude`
+  only applies to recipes saved through the local server.
+- The token lives only in that browser's extension storage. Anyone with it can
+  edit that repository's files, so keep it scoped as above and remove it from
+  the options page if you stop using it. Tokens expire; when it does, captures
+  fall back to the local server until you paste a new one.
+- Your cooking history (made dates) is never part of the public data file.
+
+If you edit `server/lib/recipe-build.js`, `normalize.js`, `tags.js`, or the
+rewriter, run `npm run build:extension` to regenerate the copy the extension
+loads; `npm test` fails if it's out of date.
+
+## Tests
+
+```bash
+npm test
+```
+
 ## Project layout
 
 ```
 server/     Express API + rewrite engines + JSON file storage
 public/     The recipe book web UI
 extension/  The Chrome extension (manifest V3)
+scripts/    Publishing, the extension bundle build, the login-item installer
+test/       Tests (npm test)
 ```
 
 Recipes are stored as individual JSON files under `server/data/recipes/`,
