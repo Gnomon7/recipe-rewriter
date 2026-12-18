@@ -9,8 +9,9 @@
 const fs = require('fs');
 const path = require('path');
 
+const { DATA_DIR: RECIPES_DIR } = require('../server/lib/store');
+
 const ROOT = path.join(__dirname, '..');
-const RECIPES_DIR = path.join(ROOT, 'server', 'data', 'recipes');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const DOCS_DIR = path.join(ROOT, 'docs');
 
@@ -35,11 +36,11 @@ function rimraf(dir) {
 // Regenerates docs/ from the current recipe data. Returns the recipe count
 // so callers (the CLI run below, or the in-app "Refresh Live Site" button's
 // server route) can report what happened without re-reading the directory.
-function publish() {
+function publish({ docsDir = DOCS_DIR } = {}) {
   const recipes = loadRecipes();
 
-  rimraf(DOCS_DIR);
-  fs.mkdirSync(path.join(DOCS_DIR, 'data'), { recursive: true });
+  rimraf(docsDir);
+  fs.mkdirSync(path.join(docsDir, 'data'), { recursive: true });
 
   for (const asset of STATIC_ASSETS) {
     const src = path.join(PUBLIC_DIR, asset);
@@ -51,13 +52,13 @@ function publish() {
       // read-only site keeps its own (green) look instead.
       content = content.replace(' class="env-local"', '');
     }
-    fs.writeFileSync(path.join(DOCS_DIR, asset), content);
+    fs.writeFileSync(path.join(docsDir, asset), content);
   }
 
-  fs.writeFileSync(path.join(DOCS_DIR, 'data', 'recipes.json'), JSON.stringify(recipes, null, 2));
+  fs.writeFileSync(path.join(docsDir, 'data', 'recipes.json'), JSON.stringify(recipes, null, 2));
 
   // Prevents GitHub Pages' default Jekyll processing from touching the site.
-  fs.writeFileSync(path.join(DOCS_DIR, '.nojekyll'), '');
+  fs.writeFileSync(path.join(docsDir, '.nojekyll'), '');
 
   return { count: recipes.length };
 }

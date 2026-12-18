@@ -1,9 +1,8 @@
 const express = require('express');
 const store = require('../lib/store');
-const { cleanText, cleanList } = require('../lib/normalize');
 const { rewriteInstructions } = require('../lib/rewriter');
-const { deriveIngredientTags, mergeTags } = require('../lib/tags');
 const { broadcast } = require('../lib/events');
+const { MISSING_RECIPE_ERROR, normalizeCapture, isUsable, assembleRecipe } = require('../lib/recipe-build');
 
 const router = express.Router();
 
@@ -25,45 +24,23 @@ router.delete('/:id', (req, res) => {
 
 router.post('/ingest', async (req, res) => {
   try {
-    const body = req.body || {};
-    const title = cleanText(body.title) || 'Untitled recipe';
-    const ingredients = cleanList(body.ingredients);
-    const instructionsOriginal = cleanList(body.instructions);
-    const sourceUrl = typeof body.sourceUrl === 'string' ? body.sourceUrl : '';
-    const image = typeof body.image === 'string' ? body.image : '';
-    const sourceTags = cleanList(body.tags);
-    const calories = Number.isFinite(body.calories) ? Math.round(body.calories) : null;
+    const capture = normalizeCapture(req.body);
+    if (!isUsable(capture)) return res.status(422).json({ error: MISSING_RECIPE_ERROR });
 
-    if (!ingredients.length || !instructionsOriginal.length) {
-      return res.status(422).json({
-        error: 'Could not find ingredients and instructions on this page. This site may not use standard recipe markup.',
-      });
-    }
-
-    let instructionsRewritten = instructionsOriginal;
+    let instructionsRewritten = capture.instructionsOriginal;
     let rewriteError = null;
     try {
-      const result = await rewriteInstructions({ title, ingredients, instructions: instructionsOriginal });
+      const result = await rewriteInstructions({
+        title: capture.title,
+        ingredients: capture.ingredients,
+        instructions: capture.instructionsOriginal,
+      });
       instructionsRewritten = result.instructions;
     } catch (err) {
       rewriteError = err.message;
     }
 
-    const tags = mergeTags([sourceTags, deriveIngredientTags(ingredients)]);
-
-    const recipe = store.saveRecipe({
-      title,
-      sourceUrl,
-      image,
-      ingredients,
-      instructionsOriginal,
-      instructionsRewritten,
-      rewriteError,
-      tags,
-      calories,
-      madeDates: [],
-      createdAt: new Date().toISOString(),
-    });
+    const recipe = store.saveRecipe(assembleRecipe(capture, { instructionsRewritten, rewriteError }));
 
     broadcast('recipes-changed');
     res.status(201).json(recipe);

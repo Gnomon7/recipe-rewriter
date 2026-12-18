@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Recipe Book Capture — Settings</title>
+<style>
+  :root { color-scheme: light dark; --accent: #3f8a57; --line: #c9d6cb; }
+  body { font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 640px; margin: 2.5rem auto; padding: 0 1.25rem; }
+  h1 { font-size: 1.4rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.05rem; margin: 1.8rem 0 .4rem; }
+  p, li { color: inherit; opacity: .85; }
+  label { display: block; font-weight: 600; margin: 1rem 0 .25rem; }
+  input { width: 100%; box-sizing: border-box; padding: .5rem .65rem; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; }
+  .row { display: flex; gap: .75rem; }
+  .row > div { flex: 1; }
+  .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.2rem; }
+  button { font: inherit; font-weight: 600; padding: .5rem 1rem; border-radius: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
+  button.primary { background: var(--accent); color: #fff; }
+  button.danger { border-color: #b3402f; color: #b3402f; }
+  #status { margin-top: 1rem; min-height: 1.4em; font-weight: 600; }
+  #status.ok { color: var(--accent); }
+  #status.bad { color: #b3402f; }
+  code { background: rgba(127,127,127,.18); padding: .05rem .3rem; border-radius: 4px; }
+  ol { padding-left: 1.2rem; }
+</style>
+</head>
+<body>
+<h1>Recipe Book Capture</h1>
+<p>Optional. Add a GitHub token and a captured recipe is saved straight to your live site, even when the local server isn't running. Without one, recipes go to the local server as before.</p>
+
+<h2>Connect GitHub</h2>
+<ol>
+  <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token</a>.</li>
+  <li>Under <b>Repository access</b>, choose <b>Only select repositories</b> and pick your recipe book repository.</li>
+  <li>Under <b>Repository permissions</b>, set <b>Contents</b> to <b>Read and write</b>. Nothing else.</li>
+  <li>Generate it, copy it, and paste it below. GitHub only shows it once.</li>
+</ol>
+
+<label for="repo">Repository (owner/name)</label>
+<input id="repo" autocomplete="off" spellcheck="false" />
+<div class="row">
+  <div>
+    <label for="branch">Branch the site is published from</label>
+    <input id="branch" autocomplete="off" spellcheck="false" />
+  </div>
+</div>
+<label for="token">Fine-grained token</label>
+<input id="token" type="password" autocomplete="off" spellcheck="false" />
+
+<div class="actions">
+  <button id="save" class="primary" type="button">Save</button>
+  <button id="test" type="button">Test connection</button>
+  <button id="remove" class="danger" type="button">Remove token</button>
+</div>
+<p id="status" role="status"></p>
+<p><small>The token is stored only in this browser's extension storage (not synced). Anyone with it can edit that one repository's files, so keep it scoped as above and remove it here if you stop using it.</small></p>
+<script src="github.js"></script>
+<script src="options.js"></script>
+</body>
+</html>

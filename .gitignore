@@ -5,3 +5,4 @@ server/data/recipes/*.json
 *.log
 .claude/*
 !.claude/commands/
+server/data/recipes/deleted-ids.txt

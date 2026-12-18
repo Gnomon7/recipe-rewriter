@@ -1,20 +1,18 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const { makeId } = require('./recipe-build');
 
-const DATA_DIR = path.join(__dirname, '..', 'data', 'recipes');
+// RECIPE_DATA_DIR exists so tests can point the store at a scratch folder.
+const DATA_DIR = process.env.RECIPE_DATA_DIR || path.join(__dirname, '..', 'data', 'recipes');
+
+// Ids deleted here, one per line. Recipes can also arrive from the published
+// copy on GitHub (see sync.js); without this, deleting one locally would just
+// get it re-imported on the next sync. Not .json, so listRecipes ignores it.
+const TOMBSTONE_FILE = path.join(DATA_DIR, 'deleted-ids.txt');
 
 function ensureDir() {
   fs.mkdirSync(DATA_DIR, { recursive: true });
-}
-
-function slugify(title) {
-  const slug = String(title || 'recipe')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/(^-|-$)/g, '')
-    .slice(0, 60);
-  return slug || 'recipe';
 }
 
 function filePathFor(id) {
@@ -45,19 +43,29 @@ function getRecipe(id) {
 
 function saveRecipe(recipe) {
   ensureDir();
-  const id = recipe.id || `${slugify(recipe.title)}-${crypto.randomUUID().slice(0, 8)}`;
+  const id = recipe.id || makeId(recipe.title, crypto.randomUUID());
   const toSave = { ...recipe, id };
   fs.writeFileSync(filePathFor(id), JSON.stringify(toSave, null, 2));
   return toSave;
+}
+
+function deletedIds() {
+  try {
+    return new Set(fs.readFileSync(TOMBSTONE_FILE, 'utf8').split('\n').map((s) => s.trim()).filter(Boolean));
+  } catch {
+    return new Set();
+  }
 }
 
 function deleteRecipe(id) {
   const file = filePathFor(id);
   if (fs.existsSync(file)) {
     fs.unlinkSync(file);
+    ensureDir();
+    fs.appendFileSync(TOMBSTONE_FILE, `${id}\n`);
     return true;
   }
   return false;
 }
 
-module.exports = { listRecipes, getRecipe, saveRecipe, deleteRecipe };
+module.exports = { listRecipes, getRecipe, saveRecipe, deleteRecipe, deletedIds, DATA_DIR };
