@@ -20,12 +20,20 @@ const STATIC_ASSETS = [
   'units.js', 'stats.js', 'book.js', 'recipe.js', 'dashboard.js',
 ];
 
+// The published copy is public: it never carries the owner's cooking history.
+// The live site keeps its own per-visitor "made" log in the browser instead
+// (see getMadeDates in public/app.js), so nothing there reads this field.
+function toPublicRecipe(recipe) {
+  const { madeDates, ...rest } = recipe;
+  return rest;
+}
+
 function loadRecipes() {
   if (!fs.existsSync(RECIPES_DIR)) return [];
   return fs
     .readdirSync(RECIPES_DIR)
     .filter((f) => f.endsWith('.json'))
-    .map((f) => JSON.parse(fs.readFileSync(path.join(RECIPES_DIR, f), 'utf8')))
+    .map((f) => toPublicRecipe(JSON.parse(fs.readFileSync(path.join(RECIPES_DIR, f), 'utf8'))))
     .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
 }
 
