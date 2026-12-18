@@ -39,7 +39,6 @@
       "Potato"
     ],
     "calories": 252,
-    "madeDates": [],
     "createdAt": "2026-11-26T19:42:43.848Z",
     "id": "sweet-potato-casserole-with-candied-pecans-720222f2"
   },
@@ -100,7 +99,6 @@
       "Beans"
     ],
     "calories": 320,
-    "madeDates": [],
     "createdAt": "2026-11-06T20:01:21.561Z",
     "id": "next-level-vegan-enchiladas-50a55ead"
   },
@@ -146,7 +144,6 @@
       "American"
     ],
     "calories": 503,
-    "madeDates": [],
     "createdAt": "2026-09-22T06:23:17.852Z",
     "id": "sheet-pan-gnocchi-with-asparagus-7d0568ad"
   },
@@ -192,9 +189,6 @@
       "American"
     ],
     "calories": 503,
-    "madeDates": [
-      "2026-09-22"
-    ],
     "createdAt": "2026-09-22T06:19:39.718Z",
     "id": "sheet-pan-gnocchi-with-asparagus-260fe8f2"
   },
@@ -244,9 +238,6 @@
       "Cheese"
     ],
     "calories": 236,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-21T23:23:14.000Z",
     "id": "instant-pot-lentil-soup-d532f320"
   },
@@ -294,10 +285,6 @@
       "Chicken"
     ],
     "calories": 420,
-    "madeDates": [
-      "2026-09-21",
-      "2026-09-22"
-    ],
     "createdAt": "2026-09-21T20:23:37.000Z",
     "id": "cashew-chicken-stir-fry-0e90fad3"
   },
@@ -345,9 +332,6 @@
       "Salmon"
     ],
     "calories": 785,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-21T20:00:42.670Z",
     "id": "sheet-pan-salmon-and-kale-a35b8b5b"
   },
@@ -404,9 +388,6 @@
       "Cheese"
     ],
     "calories": 501,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-21T19:29:59.294Z",
     "id": "buffalo-chicken-and-roasted-potato-casserole-75d2fec6"
   },
@@ -443,9 +424,6 @@
       "Chicken"
     ],
     "calories": 100,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-21T09:00:24.497Z",
     "id": "how-to-cook-asparagus-8e0fee69"
   },
@@ -492,9 +470,6 @@
       "Cheese"
     ],
     "calories": 363,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-21T08:56:25.318Z",
     "id": "creamy-garlic-chicken-spanakopita-skillet-recipe-11bbb7d3"
   },
@@ -519,9 +494,6 @@
       "Beverage"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-21T08:40:47.929Z",
     "id": "the-best-gin-and-tonic-1d78b635"
   },
@@ -566,7 +538,6 @@
       "dinner"
     ],
     "calories": null,
-    "madeDates": [],
     "createdAt": "2026-09-21T08:38:22.428Z",
     "id": "hanger-steak-with-charred-scallion-sauce-367ac9a4"
   },
@@ -614,7 +585,6 @@
       "Eggs"
     ],
     "calories": 4771,
-    "madeDates": [],
     "createdAt": "2026-09-21T08:31:46.956Z",
     "id": "crunchy-fried-fish-tacos-recipe-484a8e45"
   },
@@ -673,9 +643,6 @@
       "Quinoa"
     ],
     "calories": 295,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-21T08:22:17.813Z",
     "id": "lentil-meatballs-with-indian-coconut-curry-sauce-695084aa"
   },
@@ -708,9 +675,6 @@
       "Beverage"
     ],
     "calories": 152,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-20T22:15:27.000Z",
     "id": "perfect-guest-e305f4c0"
   },
@@ -743,10 +707,6 @@
       "breakfast"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-09-20",
-      "2026-09-22"
-    ],
     "createdAt": "2026-09-20T09:23:26.000Z",
     "id": "ba-s-best-hash-browns-386ae54e"
   },
@@ -791,9 +751,6 @@
       "Beef"
     ],
     "calories": 422,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-19T01:28:29.000Z",
     "id": "beef-stroganoff-b8a4cf75"
   },
@@ -841,7 +798,6 @@
       "Potato"
     ],
     "calories": 374,
-    "madeDates": [],
     "createdAt": "2026-09-19T01:28:22.000Z",
     "id": "vegan-lentil-sweet-potato-cottage-pie-7d25c9f8"
   },
@@ -882,10 +838,6 @@
       "Cheese"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-09-19",
-      "2026-09-20"
-    ],
     "createdAt": "2026-09-18T13:46:58.000Z",
     "id": "baked-gnocchi-with-sausage-kale-and-pesto-3a76a1b0"
   },
@@ -917,9 +869,6 @@
       "Italian"
     ],
     "calories": 254,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-17T22:41:50.000Z",
     "id": "peach-and-tomato-caprese-salad-765ce7f6"
   },
@@ -969,7 +918,6 @@
       "American"
     ],
     "calories": 190,
-    "madeDates": [],
     "createdAt": "2026-09-14T02:32:41.000Z",
     "id": "easy-white-mountain-bread-6da3af0a"
   },
@@ -1035,11 +983,6 @@
       "Cheese"
     ],
     "calories": 448,
-    "madeDates": [
-      "2026-09-14",
-      "2026-09-17",
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-13T05:14:53.000Z",
     "id": "world-s-best-lasagna-23ddd6b5"
   },
@@ -1083,9 +1026,6 @@
       "Potato"
     ],
     "calories": 522,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-13T03:08:11.000Z",
     "id": "smashed-aloo-gobi-style-naan-da355da4"
   },
@@ -1130,10 +1070,6 @@
       "Chocolate"
     ],
     "calories": 386,
-    "madeDates": [
-      "2026-09-19",
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-12T15:50:33.000Z",
     "id": "best-brownie-recipe-ever-d87aa6f5"
   },
@@ -1188,9 +1124,6 @@
       "Cheese"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-09-16"
-    ],
     "createdAt": "2026-09-11T16:31:42.000Z",
     "id": "root-beer-smash-burgers-08df42e7"
   },
@@ -1235,11 +1168,6 @@
       "Eggs"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-09-18",
-      "2026-09-19",
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-10T08:05:28.000Z",
     "id": "cardamom-sour-cream-waffles-3fcf9366"
   },
@@ -1295,7 +1223,6 @@
       "Cheese"
     ],
     "calories": 279,
-    "madeDates": [],
     "createdAt": "2026-09-09T10:42:06.000Z",
     "id": "spinach-and-potato-frittata-821f9876"
   },
@@ -1336,10 +1263,6 @@
       "Cheese"
     ],
     "calories": 195,
-    "madeDates": [
-      "2026-09-09",
-      "2026-09-19"
-    ],
     "createdAt": "2026-09-08T13:52:33.000Z",
     "id": "zucchini-casserole-recipe-26d55646"
   },
@@ -1378,10 +1301,6 @@
       "Sausage"
     ],
     "calories": 307,
-    "madeDates": [
-      "2026-09-18",
-      "2026-09-22"
-    ],
     "createdAt": "2026-09-08T00:31:09.000Z",
     "id": "keto-zuppa-toscana-d03dac28"
   },
@@ -1433,7 +1352,6 @@
       "Lentils"
     ],
     "calories": 285,
-    "madeDates": [],
     "createdAt": "2026-09-07T21:40:30.000Z",
     "id": "vegan-lentil-mushroom-stew-d065c43c"
   },
@@ -1480,7 +1398,6 @@
       "Chocolate"
     ],
     "calories": 124,
-    "madeDates": [],
     "createdAt": "2026-09-07T20:32:12.000Z",
     "id": "the-best-chocolate-cake-recipe-ever-c32feba0"
   },
@@ -1524,7 +1441,6 @@
       "Potato"
     ],
     "calories": 274,
-    "madeDates": [],
     "createdAt": "2026-09-07T19:53:54.000Z",
     "id": "andalusian-chickpea-and-spinach-soup-18e5ee4e"
   },
@@ -1573,7 +1489,6 @@
       "Eggs"
     ],
     "calories": 154,
-    "madeDates": [],
     "createdAt": "2026-09-07T17:18:48.000Z",
     "id": "gluten-free-sandwich-bread-866391b3"
   },
@@ -1631,12 +1546,6 @@
       "Cheese"
     ],
     "calories": 471,
-    "madeDates": [
-      "2026-09-11",
-      "2026-09-12",
-      "2026-09-20",
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-07T13:10:32.000Z",
     "id": "instant-pot-crack-chicken-a7cd1c6d"
   },
@@ -1699,10 +1608,6 @@
       "Cheese"
     ],
     "calories": 440,
-    "madeDates": [
-      "2026-09-14",
-      "2026-09-19"
-    ],
     "createdAt": "2026-09-07T12:20:54.000Z",
     "id": "keto-chicken-pot-pie-766d8c9a"
   },
@@ -1752,10 +1657,6 @@
       "Cheese"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-09-10",
-      "2026-09-16"
-    ],
     "createdAt": "2026-09-07T08:43:57.000Z",
     "id": "deep-dish-keto-pizza-recipe-0ac9f9a6"
   },
@@ -1803,7 +1704,6 @@
       "Lentils"
     ],
     "calories": 228,
-    "madeDates": [],
     "createdAt": "2026-09-07T07:21:34.000Z",
     "id": "one-pot-mujadara-with-leeks-and-greens-bc098d29"
   },
@@ -1845,11 +1745,6 @@
       "Beans"
     ],
     "calories": 626,
-    "madeDates": [
-      "2026-09-15",
-      "2026-09-19",
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-07T04:16:46.000Z",
     "id": "instant-pot-spicy-white-bean-beef-and-potato-stew-14163d63"
   },
@@ -1891,7 +1786,6 @@
       "Chocolate"
     ],
     "calories": 399,
-    "madeDates": [],
     "createdAt": "2026-09-07T02:03:57.000Z",
     "id": "best-chocolate-chip-cookies-99b49de4"
   },
@@ -1937,7 +1831,6 @@
       "Chocolate"
     ],
     "calories": 124,
-    "madeDates": [],
     "createdAt": "2026-09-06T07:00:31.000Z",
     "id": "chocolate-zucchini-bread-keto-low-carb-gluten-free-dea46e1b"
   },
@@ -1986,7 +1879,6 @@
       "Cheese"
     ],
     "calories": 695,
-    "madeDates": [],
     "createdAt": "2026-09-05T14:54:13.000Z",
     "id": "cajun-seafood-pasta-1cb91afb"
   },
@@ -2031,7 +1923,6 @@
       "Cheese"
     ],
     "calories": 229,
-    "madeDates": [],
     "createdAt": "2026-09-05T02:40:26.000Z",
     "id": "spanakopita-quesadilla-a545271a"
   },
@@ -2078,9 +1969,6 @@
       "Eggs"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-04T20:06:09.000Z",
     "id": "my-favorite-blueberry-cobbler-bfd93e38"
   },
@@ -2128,11 +2016,6 @@
       "Cheese"
     ],
     "calories": 331,
-    "madeDates": [
-      "2026-09-05",
-      "2026-09-08",
-      "2026-09-10"
-    ],
     "createdAt": "2026-09-04T18:11:38.000Z",
     "id": "spinach-artichoke-stuffed-chicken-recipe-374b4409"
   },
@@ -2179,10 +2062,6 @@
       "Cheese"
     ],
     "calories": 389,
-    "madeDates": [
-      "2026-09-05",
-      "2026-09-15"
-    ],
     "createdAt": "2026-09-04T09:31:12.000Z",
     "id": "keto-low-carb-shrimp-alfredo-45a8d545"
   },
@@ -2228,7 +2107,6 @@
       "Rice"
     ],
     "calories": null,
-    "madeDates": [],
     "createdAt": "2026-09-02T17:55:48.000Z",
     "id": "kale-salad-f3b233f4"
   },
@@ -2266,11 +2144,6 @@
       "Eggs"
     ],
     "calories": 137,
-    "madeDates": [
-      "2026-09-05",
-      "2026-09-06",
-      "2026-09-21"
-    ],
     "createdAt": "2026-09-01T12:55:27.000Z",
     "id": "bella-s-whole-wheat-belgian-waffles-4814d327"
   },
@@ -2303,11 +2176,6 @@
       "Chocolate"
     ],
     "calories": 640,
-    "madeDates": [
-      "2026-09-04",
-      "2026-09-10",
-      "2026-09-14"
-    ],
     "createdAt": "2026-09-01T09:19:06.000Z",
     "id": "keto-lava-cake-2a071feb"
   },
@@ -2364,9 +2232,6 @@
       "Lamb"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-09-09"
-    ],
     "createdAt": "2026-09-01T06:38:21.000Z",
     "id": "shepherd-s-pie-with-mashed-cauliflower-89c91f6a"
   },
@@ -2407,9 +2272,6 @@
       "italian"
     ],
     "calories": 896,
-    "madeDates": [
-      "2026-09-13"
-    ],
     "createdAt": "2026-08-30T15:59:27.000Z",
     "id": "steak-salad-16be3d67"
   },
@@ -2454,7 +2316,6 @@
       "Cheese"
     ],
     "calories": 415,
-    "madeDates": [],
     "createdAt": "2026-08-30T06:20:29.000Z",
     "id": "keto-goat-cheese-tart-04ec191c"
   },
@@ -2488,7 +2349,6 @@
       "American"
     ],
     "calories": 187,
-    "madeDates": [],
     "createdAt": "2026-08-30T01:48:58.000Z",
     "id": "keto-almond-flour-pie-crust-cd782ec5"
   },
@@ -2528,7 +2388,6 @@
       "Cheese"
     ],
     "calories": 349,
-    "madeDates": [],
     "createdAt": "2026-08-29T22:40:31.000Z",
     "id": "jalapeno-popper-chicken-daae0382"
   },
@@ -2571,10 +2430,6 @@
       "Cheese"
     ],
     "calories": 621,
-    "madeDates": [
-      "2026-08-29",
-      "2026-09-03"
-    ],
     "createdAt": "2026-08-28T15:14:05.000Z",
     "id": "one-pan-creamy-chicken-and-spinach-e1b631b5"
   },
@@ -2611,10 +2466,6 @@
       "eggs"
     ],
     "calories": 305,
-    "madeDates": [
-      "2026-08-28",
-      "2026-09-12"
-    ],
     "createdAt": "2026-08-28T12:59:18.000Z",
     "id": "spring-herb-frittata-4431dc7c"
   },
@@ -2659,7 +2510,6 @@
       "Chocolate"
     ],
     "calories": null,
-    "madeDates": [],
     "createdAt": "2026-08-27T00:37:48.000Z",
     "id": "fudgy-guinness-chocolate-cookies-309116c1"
   },
@@ -2702,10 +2552,6 @@
       "dinner"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-08-29",
-      "2026-09-17"
-    ],
     "createdAt": "2026-08-26T12:18:34.000Z",
     "id": "potato-and-celery-root-gratin-with-leeks-e17a506c"
   },
@@ -2752,7 +2598,6 @@
       "Chocolate"
     ],
     "calories": 428,
-    "madeDates": [],
     "createdAt": "2026-08-25T22:30:29.000Z",
     "id": "nutella-brownies-0b0c4296"
   },
@@ -2791,7 +2636,6 @@
       "Cheese"
     ],
     "calories": 393,
-    "madeDates": [],
     "createdAt": "2026-08-25T01:18:14.000Z",
     "id": "easy-taco-pie-recipe-90da118b"
   },
@@ -2841,10 +2685,6 @@
     "rewriteError": null,
     "tags": [],
     "calories": null,
-    "madeDates": [
-      "2026-08-29",
-      "2026-09-15"
-    ],
     "createdAt": "2026-08-24T05:45:16.000Z",
     "id": "real-food-cranberry-lemon-spritzer-paleo-low-carb-option-41f81f3d"
   },
@@ -2896,7 +2736,6 @@
       "American"
     ],
     "calories": 132,
-    "madeDates": [],
     "createdAt": "2026-08-23T22:29:27.000Z",
     "id": "vegan-funfetti-cookies-8514f8ea"
   },
@@ -2929,11 +2768,6 @@
       "Rice"
     ],
     "calories": 141,
-    "madeDates": [
-      "2026-08-27",
-      "2026-09-12",
-      "2026-09-21"
-    ],
     "createdAt": "2026-08-21T21:33:20.000Z",
     "id": "roasted-shishito-peppers-recipe-66905008"
   },
@@ -2989,11 +2823,6 @@
       "Cheese"
     ],
     "calories": null,
-    "madeDates": [
-      "2026-08-28",
-      "2026-08-29",
-      "2026-09-15"
-    ],
     "createdAt": "2026-08-21T16:04:27.000Z",
     "id": "white-bean-tortellini-soup-4d70fbb2"
   },
@@ -3033,7 +2862,6 @@
       "Cheese"
     ],
     "calories": 87,
-    "madeDates": [],
     "createdAt": "2026-08-19T02:08:32.000Z",
     "id": "keto-sausage-puffs-d254f292"
   },
@@ -3072,11 +2900,6 @@
       "Greek"
     ],
     "calories": 156,
-    "madeDates": [
-      "2026-08-25",
-      "2026-09-05",
-      "2026-09-08"
-    ],
     "createdAt": "2026-08-17T03:53:10.000Z",
     "id": "cucumber-tomato-salad-9d7252ea"
   },
@@ -3122,11 +2945,6 @@
       "Cheese"
     ],
     "calories": 249,
-    "madeDates": [
-      "2026-08-22",
-      "2026-08-31",
-      "2026-09-03"
-    ],
     "createdAt": "2026-08-16T02:24:15.000Z",
     "id": "italian-sausage-tortellini-soup-cbb651ae"
   },
@@ -3163,7 +2981,6 @@
       "Chicken"
     ],
     "calories": 370,
-    "madeDates": [],
     "createdAt": "2026-08-14T20:19:53.000Z",
     "id": "instant-pot-chicken-adobo-11c856b7"
   },
@@ -3210,7 +3027,6 @@
       "Maple Syrup"
     ],
     "calories": 196,
-    "madeDates": [],
     "createdAt": "2026-08-11T13:17:11.000Z",
     "id": "maple-dijon-roasted-vegetables-139c6b84"
   },
@@ -3271,7 +3087,6 @@
       "Beef"
     ],
     "calories": 306,
-    "madeDates": [],
     "createdAt": "2026-08-10T21:30:13.000Z",
     "id": "keto-chili-recipe-low-carb-chili-d385626a"
   },
@@ -3335,11 +3150,6 @@
       "Lentils"
     ],
     "calories": 431,
-    "madeDates": [
-      "2026-08-13",
-      "2026-09-07",
-      "2026-09-08"
-    ],
     "createdAt": "2026-08-09T07:27:00.000Z",
     "id": "vegan-lentil-tortilla-soup-67175774"
   },
@@ -3382,10 +3192,6 @@
       "Potato"
     ],
     "calories": 727,
-    "madeDates": [
-      "2026-08-09",
-      "2026-08-25"
-    ],
     "createdAt": "2026-08-08T09:47:38.000Z",
     "id": "ginger-coconut-sweet-potato-and-rice-stew-with-spiced-chili--e443d44c"
   },
@@ -3433,7 +3239,6 @@
       "American"
     ],
     "calories": 277,
-    "madeDates": [],
     "createdAt": "2026-08-08T07:53:00.000Z",
     "id": "grilled-tri-tip-steak-marinade-ac03c136"
   },
@@ -3476,7 +3281,6 @@
       "Eggs"
     ],
     "calories": 237,
-    "madeDates": [],
     "createdAt": "2026-08-08T03:42:11.000Z",
     "id": "keto-cranberry-muffin-recipe-8b14828f"
   },
@@ -3526,7 +3330,6 @@
       "French"
     ],
     "calories": 129,
-    "madeDates": [],
     "createdAt": "2026-08-07T11:49:06.000Z",
     "id": "ridiculously-easy-rosemary-bread-cf9f70b3"
   },
@@ -3566,9 +3369,6 @@
       "Cheese"
     ],
     "calories": 81,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-08-06T23:56:33.000Z",
     "id": "roasted-red-pepper-and-feta-puff-pastry-bites-ccb5612e"
   },
@@ -3613,10 +3413,6 @@
       "Chocolate"
     ],
     "calories": 115,
-    "madeDates": [
-      "2026-08-12",
-      "2026-08-30"
-    ],
     "createdAt": "2026-08-06T16:24:45.000Z",
     "id": "melt-in-your-mouth-buttermilk-chocolate-cookies-1ab07b5c"
   },
@@ -3660,7 +3456,6 @@
       "Chocolate"
     ],
     "calories": 180,
-    "madeDates": [],
     "createdAt": "2026-08-03T13:50:09.000Z",
     "id": "keto-chocolate-chip-cookies-a934c0dc"
   },
@@ -3712,9 +3507,6 @@
       "Mexican"
     ],
     "calories": 574,
-    "madeDates": [
-      "2026-08-31"
-    ],
     "createdAt": "2026-08-03T07:07:22.000Z",
     "id": "baja-avocado-tacos-with-chipotle-crema-pickled-slaw-bb81edf2"
   },
@@ -3759,9 +3551,6 @@
       "Potato"
     ],
     "calories": 699,
-    "madeDates": [
-      "2026-09-21"
-    ],
     "createdAt": "2026-08-03T03:30:01.000Z",
     "id": "mom-s-chicken-pot-pie-7ad29a97"
   }
